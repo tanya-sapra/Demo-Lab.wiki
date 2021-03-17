@@ -33,6 +33,14 @@ The "docker run" command is:
 
 The name of the image is the only required argument to run the docker run command. Also if the image is not present on the local system, it is then pulled from the docker registry.
 
+The command to view running Docker containers is:
+
+                                    docker ps
+
+The command to view all containers whether running or stopped we run the command:
+
+                                    docker ps -a
+
 ## Docker start
 
 Docker start command will start one or more stopped containers. The command is:
