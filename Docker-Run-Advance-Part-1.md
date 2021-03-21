@@ -24,22 +24,31 @@ We can mount the volumes in different ways like we can use the flag -v/--volume 
 
                            docker volume create <volume-name>
 
+![](https://github.com/tanya-sapra/Demo-Lab/blob/main/images1/Volume-create.png)
+
 ### List a volume
 
                            docker volume ls
+
+![](https://github.com/tanya-sapra/Demo-Lab/blob/main/images1/list-volumes.png)
 
 ### Inspect a volume
 
                            docker volume inspect <volume-name>
 
+![](https://github.com/tanya-sapra/Demo-Lab/blob/main/images1/inspect-volume.png)
+
 ### Remove a volume
 
                            docker volume rm <volume-name>
+
+![](https://github.com/tanya-sapra/Demo-Lab/blob/main/images1/remove-volume.png)
 
 ### Start a container with a volume
 
                            docker run -d -v <volume-name>:<file> <image>
 
+![](https://github.com/tanya-sapra/Demo-Lab/blob/main/images1/start-container.png)
 
 ## Docker Port Mapping
 
@@ -51,9 +60,15 @@ When we create a container and want to expose that container on our localhost th
 
                           docker run -d -p <localhost Port>:<Container Exposed Port> <image>
 
+![](https://github.com/tanya-sapra/Demo-Lab/blob/main/images1/small-p.png)
 
 ### Port mapping using -P
 
                           docker run -d -P <image>
 
+![](https://github.com/tanya-sapra/Demo-Lab/blob/main/images1/capital-P.png)
+
 We can check the exposed port by running the command "docker ps"
+
+![](https://github.com/tanya-sapra/Demo-Lab/blob/main/images1/list-ports.png)
+
