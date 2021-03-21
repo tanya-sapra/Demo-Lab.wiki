@@ -49,11 +49,11 @@ When we create a container and want to expose that container on our localhost th
 
 ### Port Mapping using -p
 
-                          docker run -d -p 8080:80 <image>
+                          docker run -d -p <localhost Port>:<Container Exposed Port> <image>
 
 
 ### Port mapping using -P
 
                           docker run -d -P <image>
 
-We can check the exposed port by running command "docker ps"
+We can check the exposed port by running the command "docker ps"
