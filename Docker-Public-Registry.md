@@ -14,7 +14,14 @@ DockerHub is a hosted registry solution by Docker Inc. Besides public and privat
 
 A public registry is accessible by anyone running Docker, and image names include the organization/username.
 For example, the images that we have been pulling in the previous labs included the organization name "Opstree" and then the image name like ```opstree/empms-db```. 
-When we write the command ``` docker pull opstree/empms-db``` an image with tag latest is pulled from the Docker Hub to your local machine.
+
+When we write the command:-
+```bash
+docker pull opstree/empms-db:1.0
+```
+
+With this command, an image with tag 1.0 is pulled from the Docker Hub to your local machine.
+
 
 
 
