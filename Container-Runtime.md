@@ -1,0 +1,3 @@
+# Container Runtime
+
+Runtime refers to the lifecycle phase of a program or the usage of a specific language to execute a program. A container runtime functions similarly to the latter- it's software that runs and manages the components required to run the containers. These tools make it easier to securely execute and efficiently deploy containers and a key component of container management. As containers themselves have evolved and changed, so have their runtimes.
